@@ -1,0 +1,13 @@
+<! DOCTYPE html>
+<html>
+<head>
+<title>Gym Management</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<hi>Welcome to Gym Management System</h1>
+<button>join Gym</button>
+
+</body>
+</html>
