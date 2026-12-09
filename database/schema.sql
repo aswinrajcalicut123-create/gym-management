@@ -1,0 +1,5 @@
+CREATE TABLE members(
+id INT PRIMARY KEY,
+name VARCHAR(100),
+plan VARCHAR(50)
+);
